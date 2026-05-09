@@ -1,0 +1,5 @@
+1. First of all, Anaconda environment and Python (3.9 or upper release) must be installed on the device that you are using.
+2. Open the terminal and install the required dependencies. You can copy-paste the command below:
+pip install openai customtkinter python-dotenv langchain-openai langchain-community tiktoken chromadb
+3. Important! Go to the src/ folder and open the .env file. You have to paste an OpenAI API Key on the right hand side (I cannot share my key due to security concerns). Otherwise the program will not work properly.
+4. On the terminal, run the command "python app.py".

@@ -1,0 +1,76 @@
+Software Testing Lab Exercises
+
+Exercise GroupDesign and Development of Automated Tests 1.6 points
+Objective: Demonstrate proficiency in UI automation, synchronization, data-driven testing, and test orchestration.
+Prerequisites: Students must evaluate their chosen test automation tool to ensure it has capabilities to handle dynamic 
+elements, file I/O and orchestration.
+Exercise 1Formal Test Case Definition and Environment Setup 0.4 points
+Task 1.1Document a Test Case for E-Commerce Workflow in a structured format based on requirements:
+Target Application: https://demowebshop.tricentis.com/
+Define at least 10 key attributes for your Test Case and create it.
+The Test Case must contain at least 20 logical steps.
+Add navigation steps and CRUD actions (for example: end-to-end happy path).
+Add multiple items to the shopping cart based on the price range. (For example: pick items which cost more than 900 $)
+Task 1.2Choose your test automation tool and set up your local test automation environment:
+Target Application: https://demowebshop.tricentis.com/
+Application home page should be opened
+Exercise 2E-Commerce Workflow Test Case Automation 0.4 points
+Task 2.1Automate your Test Case from 1.1
+Target Application: https://demowebshop.tricentis.com/
+Automate dynamic selections (based on the price range).
+At least 5 verifications should be present in a Test Script (at least one arithmetic verification).
+Do not use thread sleep functions or pause test execution.
+Do not use filtering/sorting functionality provided in the Target Application.
+Task 2.2Automate additional Test
+Target Application: https://demoqa.com/
+Select the "Elements" tab.
+Choose the "Web Tables" menu item.
+Add enough elements to create a second page in the pagination.
+Navigate to the second page by clicking "Next."
+Delete an element on the second page.
+Ensure that pagination automatically returns to the first page and that the number of pages is reduced to one.
+Exercise 3Widgets and Dynamic DOM 0.4 points
+Task 3.1Progress Bar Synchronization
+Target Application: https://demoqa.com/
+Document a Test Case in your format for the Progress Bar widget.
+At least 2 verifications should be present in a Test Case.
+Automate the created test case.
+Do not use thread sleep functions or pause test execution, use intelligent conditional waits if needed.
+Task 3.2Dynamic Properties
+Target Application: https://demoqa.com/
+Document a Test Case in your format for the Dynamic Properties.
+At least 2 verifications should be present in a Test Case.
+Automate the created test case.
+Do not use thread sleep functions or pause test execution, use intelligent conditional waits if needed.
+
+Exercise GroupDevelopment of web service tests 0.8 points
+Objective: Demonstrate proficiency in Web Service automation
+Prerequisites: Students must use Postman and Newman
+Exercise 1Configuring OAuth 2.0 and sending an email using Postman 0.4 points
+Helpful sources: - https://www.postman.com/downloads/- https://console.cloud.google.com/apis/dashboard- https://developers.google.com/gmail/api/reference/rest/v1/users.messages/send- https://developers.google.com/gmail/api/reference/rest/v1/users.messages#Message- https://learning.postman.com/docs/sending-requests/authorization/#oauth-20- https://www.base64encode.org/
+Sample query content conforming to RFC 2822:
+From: <your_mail_here>@gmail.com
+To: <your_mail_here>@gmail.com
+Subject: Test Email
+Hello world!
+Target application URL https://gmail.googleapis.com
+Task 1.1 Configure OAuth 2.0
+Configure OAuth 2.0 authorization for Google Cloud with Gmail API
+Configure OAuth 2.0 authorization in the Postman request for Gmail API
+Task 1.2 Use Postman to send an email via the Gmail API
+Create a automated test case that sends an email using the Gmail API using OAuth 2.0
+Verify that the email was successfully sent
+Exercise 2Automating a Web Service test scenario and orchestrating it using Postman and Newman 0.4 points
+Task 2.1 Automate test scenario - adding a new label to an email
+Automate the following scenario:- Create and send a new email- Create a new label- Add the newly created label to the sent email- Create a request which would return a list of emails that have the newly added label
+Each API request in the collection must have at least 2 verifications
+The test must define and execute: 
+preconditions: (e.g., generating randomized test data, creating entities), 
+postconditions: (e.g., data cleanup).
+The Test script must use at least 2 variable scopes (e.g., local, environment)
+Task 2.2 Configure a scheduled execution for the test created in 2.1
+The tests must run automatically without human intervention at a specific time.
+Provide proof of the scheduled test suite execution.
+The automated test scenario should run as a collection using Newman
+Note:- The OAuth token may not be exported to the collection, thus it may have to be provided as a parameter
+when running through Newman- The OAuth token can be provided as a URL parameter or a header when making a request
